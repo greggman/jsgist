@@ -50,7 +50,7 @@ async function main() {
     }
   });
 
-  iframe.src = createURL('https://jsgistrunner.devcomments.org/runner-03.html', {url: 'https://jsgist.org/jsgist-runner.js'});
+  iframe.src = createURL('https://jsgistrunner.jsgist-snippets.org/runner-03.html', {url: 'https://jsgist.org/jsgist-runner.js'});
 }
 
 main();

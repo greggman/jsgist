@@ -95,11 +95,11 @@
 
   chrome:
     Error: msg
-        at https://jsgistrunner.devcomments.org/user-jsgist.html:24:13
+        at https://jsgistrunner.jsgist-snippets.org/user-jsgist.html:24:13
   firefox:
-    @https://jsgistrunner.devcomments.org/user-jsgist.html:24:13
+    @https://jsgistrunner.jsgist-snippets.org/user-jsgist.html:24:13
   safari:
-    module code@https://jsgistrunner.devcomments.org/user-jsgist.html:24:22
+    module code@https://jsgistrunner.jsgist-snippets.org/user-jsgist.html:24:22
     evaluate@[native code]
     moduleEvaluation@[native code]
     [native code]

@@ -65,7 +65,7 @@ export default class Runner extends React.Component {
         this.iframe = iframe;
         iframe.src = isDevelopment
             ? createURL(`http://${window.location.hostname}:8081/runner-03.html`, {url: `http://${window.location.hostname}:8080/jsgist-runner.js`, ...extra})
-            : createURL('https://jsgistrunner.devcomments.org/runner-03.html', {url: 'https://jsgist.org/jsgist-runner.js', ...extra});
+            : createURL('https://jsgistrunner.jsgist-snippets.org/runner-03.html', {url: 'https://jsgist.org/jsgist-runner.js', ...extra});
         if (blank) {
           iframe.style.background = 'none';
         }
